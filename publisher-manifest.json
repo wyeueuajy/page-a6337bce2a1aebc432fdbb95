@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "template_version": "612e752c89f695570dfa",
+  "page_size": 20,
+  "site_id": "d56e489be602b35f87b3b13d",
+  "owner": "wyeueuajy",
+  "repo": "page-a6337bce2a1aebc432fdbb95",
+  "title": "一元机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a6337bce2a1aebc432fdbb95",
+      "a": "一元机场",
+      "b": "2026最新注册地址",
+      "entity": "一元机场",
+      "brand": "一元机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d6ac9d2b4964d391ffc78dbe2093f309d773b22ec8effa3bf6a8ddada5512664",
+      "content": {
+        "keyword1": "一元机场",
+        "keyword2": "2026最新注册地址",
+        "primary_entity": "一元机场",
+        "content": {
+          "AI_CLIENTS_INTRO": "选择客户端时，先确认设备系统：Android 可选用 Clash for Android、v2rayNG；iOS 可选用 Shadowrocket、Stash；Windows 可选用 Clash Verge、v2rayN；macOS 可选用 ClashX、Stash；路由器可选用 OpenWrt 上的 PassWall 或 Clash。不同客户端导入订阅的方式有差异，建议按所选客户端的文档操作。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量需求选定版本，再按客户端文档完成订阅配置，即可开始使用一元机场。",
+          "AI_CLOSING_TITLE": "选好套餐与客户端",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档套餐，月付与年付两种周期，覆盖 3 至 20 台设备在线需求，每月流量从 100GB 到 1000GB，按设备数量与使用强度选择即可。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备同时在线；旗舰版每月 300GB，支持 5 台设备；团队版每月 1000GB，支持 20 台设备。按日常设备数量和流量消耗选择对应版本即可。",
+          "AI_FAQ_ANSWER_2": "可以。旗舰版包含全节点原生流媒体解锁与 IPLC 专线游戏加速优化，基础版解锁基础流媒体，团队版提供 VIP 专属高带宽节点。按常用场景选择相应版本。",
+          "AI_FAQ_ANSWER_3": "在客户端中新建订阅，将订阅链接粘贴到订阅地址栏，更新后选择节点连接。不同客户端入口名称略有差异，按对应客户端文档配置即可。",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台、旗舰版支持 5 台、团队版支持 20 台设备同时在线。若设备较多或需要多人共用，团队版更合适；个人少量设备选基础版或旗舰版即可。",
+          "AI_FAQ_ANSWER_5": "月付按基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月计费；年付分别为 ¥150/年、¥350/年、¥850/年。使用周期较长时，年付方式更省费用。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量、流媒体解锁与付费周期。",
+          "AI_FAQ_QUESTION_1": "一元机场不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "一元机场支持流媒体解锁和游戏加速吗？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "同时在线设备数量不够用怎么办？",
+          "AI_FAQ_QUESTION_5": "月付和年付的计费方式有何不同？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐规格、使用场景和周期选择三个角度了解一元机场。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备同时在线，适合手机或电脑单点使用；旗舰版每月 300GB，支持 5 台设备，并包含 IPLC 专线游戏加速优化；团队版每月 1000GB，支持 20 台设备，提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TEXT_2": "按日常使用强度选择：刷网页和社交为主选基础版；常看流媒体或玩在线游戏可选旗舰版，其全节点原生流媒体解锁和专线优化更贴合这类场景；多人共用或设备较多选团队版。",
+          "AI_FEATURE_TEXT_3": "月付适合短期体验或临时使用，年付适合长期稳定使用，三种版本均可按月付或按年付方式计费，年付周期折算后费用更低。",
+          "AI_FEATURE_TITLE_1": "三档规格清晰",
+          "AI_FEATURE_TITLE_2": "按场景匹配版本",
+          "AI_FEATURE_TITLE_3": "月付年付可选",
+          "AI_GUIDE_INTRO": "先确定使用设备与流量需求，再对比套餐规格，最后按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "一元机场提供基础版、旗舰版、团队版三档套餐，月付与年付两种周期可选。基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线优化；团队版每月 1000GB、支持 20 台设备，按实际设备数量和流量需求选择即可。",
+          "AI_HERO_SUBTITLE": "多档套餐 按设备选版",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备在线需求，月流量从 100GB 到 1000GB，年付折算更省。",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版提供 VIP 专属高带宽节点。",
+          "AI_HIGHLIGHT_3": "月付与年付两种计费周期，按实际使用时长灵活选择，减少不必要的周期支出。",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含专线优化；团队版每月 1000GB、20 台设备。月付与年付两种周期，按年付折算后费用更低。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求确定版本：少量设备选基础版，兼顾流媒体与游戏选旗舰版，多人共用选团队版。",
+          "AI_STEP_TEXT_2": "查看所选版本对应设备数量与流量额度是否满足日常使用，确认月付或年付周期。",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅链接，更新节点后按需选择连接，具体步骤以所用客户端文档为准。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "一元机场套餐与使用"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_generation": {
+          "version": 5,
+          "task": "a6337bce2a1aebc432fdbb95",
+          "related_topics": []
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "6y4w7l.cn",
+    "host": "cn.6y4w7l.cn",
+    "kind": "subdomain"
+  },
+  "friendlinks": [
+    {
+      "host": "6y4w7l.cn",
+      "url": "https://6y4w7l.cn/",
+      "label": "狗狗加速(Doggygo)",
+      "apex": "6y4w7l.cn",
+      "kind": null,
+      "identity": "jaxqghhgjxu/page-9e971ff4c1e2396e7a78580c"
+    },
+    {
+      "host": "nijcrjv.cn",
+      "url": "https://nijcrjv.cn/",
+      "label": "一元机场",
+      "apex": "nijcrjv.cn",
+      "kind": null,
+      "identity": "qcmxgvja/page-e23f786fffa155d61c33f156"
+    },
+    {
+      "host": "njlfmm.cn",
+      "url": "https://njlfmm.cn/",
+      "label": "一元机场",
+      "apex": "njlfmm.cn",
+      "kind": null,
+      "identity": "rrwvhebydh/page-681f7721649366a078df7e68"
+    }
+  ],
+  "file_hashes": {
+    "assets/34bbf4e9a0fd0810233d02b3.webp": "d7d07334c3f70419b31cd3a257bbf811c2d3e67e2a0ec18bc53b09f2daa279d4",
+    "assets/45a482062bd7a591b2570453.webp": "031910428a05dc0bd2205d6605cdcdf0147d4ef6415d395243aac320098e8611",
+    "assets/6efb3dba466104f3f54ce413.svg": "2e9b4e3b285792cd7ebacf37c26a7f722eab1779877b2ba4bdc8c38ac97439ff",
+    "assets/be11f6304db78397b976bd37.svg": "036f15f17636460deb1c9c86aceb41181cb53677f0e2279c38a98134a4c87596",
+    "assets/90817b70db88fab525d1eb66.svg": "7f905c35eb39089371619b10deba5405503f7e6b713dbb9d60216e1d005728ef",
+    "assets/a56fecafe3d171abdd961be4.svg": "c77436b740eb2e73299e1fc38f016aa1f32d53cd78992b996f9199ef71e36fd5",
+    "assets/d3fff0bb713934cc72972266.svg": "65b1c72313501e3f5390322006b6487ad91dc45add534c7b5165a0d7debf9ff6",
+    "assets/daffb8c9d2be78fbfedfa499.svg": "2b68c597182ebefc015add015fdddf2e8b7f7fb2d7c2061fd79477b563a29995",
+    "assets/20330471454b78b363fb02ef.svg": "9c50487ec9c033e20cfdc84219bf8d3806696898332dfb05bab3a84c8d692bba",
+    "assets/d262e69d9540b5fdf4845c1d.svg": "d6a1333ed3a69df4b0f4e9674ac98ef383958e9e3d82b478b83fb771b743e507",
+    "assets/5328a545f9fa0c64666d1264.svg": "e72a0d192d132243a05e0be6632867a509bb1a90e6c3e1a3b74ee287c82f2e93",
+    "index.html": "617944f012bbb1de07e7e1426fcd66e026c07306075795f3fe042fc856a4ef7f",
+    "sitemap.xml": "c6f2cdbdf77ab8fb68fe601e2efeb399543e0558bbe607f7f182a2f73e728109",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f2a2ed296b003c44c775dc9477aacd4982293d2b998678e030c742a4bee775d0",
+    "robots.txt": "48e2a6a143bc1ce6ec4268dd638e140dd91c0d281c8bc0f8045ad69a8c9af07b",
+    "f0510d4bbe0c5635d6c769a386a4eb8a.txt": "ec8d5f168b6dd30ed0c88a3aad64215696fe648e398ffd6b96f59751b168c334"
+  },
+  "revision": "5a1428ee65fc691315469c6265f201667186022b0e0301319c5c13ed3996fe34"
+}
